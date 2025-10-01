@@ -29,6 +29,47 @@ body {
   background-color: #ffffff;
   width: 384px;
   padding: 0 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.sign-in .sign-in-describe {
+  font-size: 12px;
+  color: #526563;
+}
+
+.sign-in input {
+  width: 284px;
+  height: 39px;
+  padding: 12px 15px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  border: none;
+  outline: none;
+  background-color: #eeeeee;
+}
+
+.sign-in a {
+  font-size: 14px;
+  color: #333;
+  text-decoration: none;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.sign-in button {
+  width: 142px;
+  height: 40px;
+  padding: 12px 45px;
+  border: 1px transparent;
+  color: white;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 12px;
+  border-radius: 40px;
+  background-color: #ff4b2b;
 }
 
 .greeting {
