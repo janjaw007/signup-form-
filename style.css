@@ -76,6 +76,31 @@ body {
   background: linear-gradient(to right, #ff464c 0%, #ff416b 100%);
   width: 384px;
   padding: 0 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.greeting p {
+  margin-top: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.greeting button {
+  text-transform: uppercase;
+  height: 40px;
+  width: 147px;
+  padding: 12px 45px;
+  border: 1px white solid;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 20px;
+  background-color: transparent;
+  letter-spacing: 1;
 }
 
 .footer {
@@ -95,4 +120,9 @@ body {
 .footer div {
   margin-top: 10px;
   margin-bottom: 10px;
+}
+
+button:active {
+  transform: scale(0.95);
+  transition: transform 80ms ease-in;
 }
